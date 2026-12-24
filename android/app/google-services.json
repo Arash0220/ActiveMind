@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1074551031064",
+    "project_id": "activemind-47907",
+    "storage_bucket": "activemind-47907.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1074551031064:android:ccbfa5bb1e9d2d355d0a6d",
+        "android_client_info": {
+          "package_name": "com.activemind.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1074551031064-5a9la1dq9kthus5s5bfj5sikebrg1ip5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.activemind.app",
+            "certificate_hash": "6daf6b3bef77d34fc2af1f8dc5bc7a79a48a0cf5"
+          }
+        },
+        {
+          "client_id": "1074551031064-8386asu1qnc2evt24tdpjbch9itssood.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyADk-jAOj92WTD9KeidyEA4A9FCXYpK6cg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1074551031064-8386asu1qnc2evt24tdpjbch9itssood.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

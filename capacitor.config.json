@@ -1,0 +1,10 @@
+{
+  "appId": "com.activemind.app",
+  "appName": "ActiveMind",
+  "webDir": "www",
+  "plugins": {
+    "GoogleSignIns": {
+      "serverClientId": "1074551031064-8386asu1qnc2evt24tdpjbch9itssood.apps.googleusercontent.com"
+    }
+  }
+}
